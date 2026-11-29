@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-11-29 13:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-11-29 14:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [国考难度](https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E9%9A%BE%E5%BA%A6) — 371.3万 · 新
 2. [国考](https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83) — 160.1万 · 新
-3. [iPhoneDuo直播中爆屏](https://s.weibo.com/weibo?q=%23iPhoneDuo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F%23) — 155.5万 · 新
+3. [iPhoneDuo直播中爆屏](https://s.weibo.com/weibo?q=%23iPhoneDuo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F%23) — 157.4万 · 新
 4. [来自天宫的礼物即将抵达地球](https://s.weibo.com/weibo?q=%23%E6%9D%A5%E8%87%AA%E5%A4%A9%E5%AE%AB%E7%9A%84%E7%A4%BC%E7%89%A9%E5%8D%B3%E5%B0%86%E6%8A%B5%E8%BE%BE%E5%9C%B0%E7%90%83%23) — 134.5万 · 新
 5. [国考图推好难](https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E5%9B%BE%E6%8E%A8%E5%A5%BD%E9%9A%BE) — 134.1万 · 新
 6. [司机送还遗失手机收100元乘客报警](https://s.weibo.com/weibo?q=%23%E5%8F%B8%E6%9C%BA%E9%80%81%E8%BF%98%E9%81%97%E5%A4%B1%E6%89%8B%E6%9C%BA%E6%94%B6100%E5%85%83%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6%23) — 115.7万 · 热
 7. [户籍工作人员把刘招男改成刘照嫣](https://s.weibo.com/weibo?q=%E6%88%B7%E7%B1%8D%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E6%8A%8A%E5%88%98%E6%8B%9B%E7%94%B7%E6%94%B9%E6%88%90%E5%88%98%E7%85%A7%E5%AB%A3) — 115.7万 · 新
 8. [爷爷从来没有把刘星当成后孙](https://s.weibo.com/weibo?q=%23%E7%88%B7%E7%88%B7%E4%BB%8E%E6%9D%A5%E6%B2%A1%E6%9C%89%E6%8A%8A%E5%88%98%E6%98%9F%E5%BD%93%E6%88%90%E5%90%8E%E5%AD%99%23) — 95.3万 · 新
 9. [乘风2027 文吉儿](https://s.weibo.com/weibo?q=%E4%B9%98%E9%A3%8E2027+%E6%96%87%E5%90%89%E5%84%BF) — 91万 · 新
-10. [霍启山娜然宣布恋情](https://s.weibo.com/weibo?q=%23%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%AE%A3%E5%B8%83%E6%81%8B%E6%83%85%23) — 85万 · 热
+10. [国考多岗位无人报名](https://s.weibo.com/weibo?q=%23%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D%23) — 88.3万 · 新
 
 ### 抖音
 
