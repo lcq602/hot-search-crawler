@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-11-29 19:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-11-29 20:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -37,7 +37,7 @@
 7. [火箭131:93大胜76人](https://www.douyin.com/search/%E7%81%AB%E7%AE%AD131:93%E5%A4%A7%E8%83%9C76%E4%BA%BA) — 1164.1万
 8. [巴方官员同巴基斯坦航天员通话](https://www.douyin.com/search/%E5%B7%B4%E6%96%B9%E5%AE%98%E5%91%98%E5%90%8C%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E9%80%9A%E8%AF%9D) — 1161.5万
 9. [高交会意向成交额超1750亿元](https://www.douyin.com/search/%E9%AB%98%E4%BA%A4%E4%BC%9A%E6%84%8F%E5%90%91%E6%88%90%E4%BA%A4%E9%A2%9D%E8%B6%851750%E4%BA%BF%E5%85%83) — 1159.1万
-10. [神23和神24航天员完成在轨交接](https://www.douyin.com/search/%E7%A5%9E23%E5%92%8C%E7%A5%9E24%E8%88%AA%E5%A4%A9%E5%91%98%E5%AE%8C%E6%88%90%E5%9C%A8%E8%BD%A8%E4%BA%A4%E6%8E%A5) — 1137.5万
+10. [比玩捏捏更过瘾的是自己做捏捏](https://www.douyin.com/search/%E6%AF%94%E7%8E%A9%E6%8D%8F%E6%8D%8F%E6%9B%B4%E8%BF%87%E7%98%BE%E7%9A%84%E6%98%AF%E8%87%AA%E5%B7%B1%E5%81%9A%E6%8D%8F%E6%8D%8F) — 1141万
 
 ### 小红书
 
