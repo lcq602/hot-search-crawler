@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-01 06:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-01 07:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [失主向迪士尼捡14万戒指者道歉](https://s.weibo.com/weibo?q=%23%E5%A4%B1%E4%B8%BB%E5%90%91%E8%BF%AA%E5%A3%AB%E5%B0%BC%E6%8D%A114%E4%B8%87%E6%88%92%E6%8C%87%E8%80%85%E9%81%93%E6%AD%89%23) — 92.1万 · 热
-2. [Bin和Knight休息](https://s.weibo.com/weibo?q=%23Bin%E5%92%8CKnight%E4%BC%91%E6%81%AF%23) — 67.4万 · 新
-3. [宪法点亮生活](https://s.weibo.com/weibo?q=%23%E5%AE%AA%E6%B3%95%E7%82%B9%E4%BA%AE%E7%94%9F%E6%B4%BB%23) — 54.1万
-4. [suk采访](https://s.weibo.com/weibo?q=%23suk%E9%87%87%E8%AE%BF%23) — 49.6万 · 新
-5. [腿式机器人出口管制](https://s.weibo.com/weibo?q=%E8%85%BF%E5%BC%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6) — 38.9万
-6. [非遗大会首次在中国举办](https://s.weibo.com/weibo?q=%23%E9%9D%9E%E9%81%97%E5%A4%A7%E4%BC%9A%E9%A6%96%E6%AC%A1%E5%9C%A8%E4%B8%AD%E5%9B%BD%E4%B8%BE%E5%8A%9E%23) — 34万
-7. [伞兵ob到suk说可能退役的时候](https://s.weibo.com/weibo?q=%23%E4%BC%9E%E5%85%B5ob%E5%88%B0suk%E8%AF%B4%E5%8F%AF%E8%83%BD%E9%80%80%E5%BD%B9%E7%9A%84%E6%97%B6%E5%80%99%23) — 31.8万 · 新
-8. [wbg无缘复活赛](https://s.weibo.com/weibo?q=%23wbg%E6%97%A0%E7%BC%98%E5%A4%8D%E6%B4%BB%E8%B5%9B%23) — 31.2万 · 新
-9. [白小纯真显化成功了](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9C%9F%E6%98%BE%E5%8C%96%E6%88%90%E5%8A%9F%E4%BA%86%23) — 31.2万 · 新
-10. [越来越多人站厉娜了](https://s.weibo.com/weibo?q=%23%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E4%BA%BA%E7%AB%99%E5%8E%89%E5%A8%9C%E4%BA%86%23) — 31.1万 · 热
+2. [腿式机器人出口管制](https://s.weibo.com/weibo?q=%E8%85%BF%E5%BC%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6) — 80.3万
+3. [Bin和Knight休息](https://s.weibo.com/weibo?q=%23Bin%E5%92%8CKnight%E4%BC%91%E6%81%AF%23) — 67.4万 · 新
+4. [十二月](https://s.weibo.com/weibo?q=%E5%8D%81%E4%BA%8C%E6%9C%88) — 58.7万 · 新
+5. [宪法点亮生活](https://s.weibo.com/weibo?q=%23%E5%AE%AA%E6%B3%95%E7%82%B9%E4%BA%AE%E7%94%9F%E6%B4%BB%23) — 54.1万
+6. [suk采访](https://s.weibo.com/weibo?q=%23suk%E9%87%87%E8%AE%BF%23) — 49.6万 · 新
+7. [非遗大会首次在中国举办](https://s.weibo.com/weibo?q=%23%E9%9D%9E%E9%81%97%E5%A4%A7%E4%BC%9A%E9%A6%96%E6%AC%A1%E5%9C%A8%E4%B8%AD%E5%9B%BD%E4%B8%BE%E5%8A%9E%23) — 47.5万
+8. [伞兵ob到suk说可能退役的时候](https://s.weibo.com/weibo?q=%23%E4%BC%9E%E5%85%B5ob%E5%88%B0suk%E8%AF%B4%E5%8F%AF%E8%83%BD%E9%80%80%E5%BD%B9%E7%9A%84%E6%97%B6%E5%80%99%23) — 31.8万 · 新
+9. [wbg无缘复活赛](https://s.weibo.com/weibo?q=%23wbg%E6%97%A0%E7%BC%98%E5%A4%8D%E6%B4%BB%E8%B5%9B%23) — 31.2万 · 新
+10. [白小纯真显化成功了](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9C%9F%E6%98%BE%E5%8C%96%E6%88%90%E5%8A%9F%E4%BA%86%23) — 31.2万 · 新
 
 ### 抖音
 
-1. [摄影师拍到神舟返回绝美画面](https://www.douyin.com/search/%E6%91%84%E5%BD%B1%E5%B8%88%E6%8B%8D%E5%88%B0%E7%A5%9E%E8%88%9F%E8%BF%94%E5%9B%9E%E7%BB%9D%E7%BE%8E%E7%94%BB%E9%9D%A2) — 1209.9万
-2. [西班牙首相桑切斯承认败选](https://www.douyin.com/search/%E8%A5%BF%E7%8F%AD%E7%89%99%E9%A6%96%E7%9B%B8%E6%A1%91%E5%88%87%E6%96%AF%E6%89%BF%E8%AE%A4%E8%B4%A5%E9%80%89) — 1208.5万
+1. [西班牙首相桑切斯承认败选](https://www.douyin.com/search/%E8%A5%BF%E7%8F%AD%E7%89%99%E9%A6%96%E7%9B%B8%E6%A1%91%E5%88%87%E6%96%AF%E6%89%BF%E8%AE%A4%E8%B4%A5%E9%80%89) — 1210.1万
+2. [摄影师拍到神舟返回绝美画面](https://www.douyin.com/search/%E6%91%84%E5%BD%B1%E5%B8%88%E6%8B%8D%E5%88%B0%E7%A5%9E%E8%88%9F%E8%BF%94%E5%9B%9E%E7%BB%9D%E7%BE%8E%E7%94%BB%E9%9D%A2) — 1209.9万
 3. [晒晒我的年度宝藏好物](https://www.douyin.com/search/%E6%99%92%E6%99%92%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%AE%9D%E8%97%8F%E5%A5%BD%E7%89%A9) — 1183.6万
 4. [宪法点亮生活](https://www.douyin.com/search/%E5%AE%AA%E6%B3%95%E7%82%B9%E4%BA%AE%E7%94%9F%E6%B4%BB) — 1177.7万
-5. [等一场十二月的奇迹](https://www.douyin.com/search/%E7%AD%89%E4%B8%80%E5%9C%BA%E5%8D%81%E4%BA%8C%E6%9C%88%E7%9A%84%E5%A5%87%E8%BF%B9) — 1136.6万
-6. [非洲菊花环好出片](https://www.douyin.com/search/%E9%9D%9E%E6%B4%B2%E8%8F%8A%E8%8A%B1%E7%8E%AF%E5%A5%BD%E5%87%BA%E7%89%87) — 1127.9万
-7. [意甲卡利亚里vsAC米兰](https://www.douyin.com/search/%E6%84%8F%E7%94%B2%E5%8D%A1%E5%88%A9%E4%BA%9A%E9%87%8CvsAC%E7%B1%B3%E5%85%B0) — 1116.1万
-8. [贵州茅台回应张雪了](https://www.douyin.com/search/%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%E5%9B%9E%E5%BA%94%E5%BC%A0%E9%9B%AA%E4%BA%86) — 1110.2万
-9. [把繁荣主义带进冬天](https://www.douyin.com/search/%E6%8A%8A%E7%B9%81%E8%8D%A3%E4%B8%BB%E4%B9%89%E5%B8%A6%E8%BF%9B%E5%86%AC%E5%A4%A9) — 1066.9万
-10. [冬天属于短外套还是长外套](https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E5%B1%9E%E4%BA%8E%E7%9F%AD%E5%A4%96%E5%A5%97%E8%BF%98%E6%98%AF%E9%95%BF%E5%A4%96%E5%A5%97) — 1054.4万
+5. [贵州茅台回应张雪了](https://www.douyin.com/search/%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%E5%9B%9E%E5%BA%94%E5%BC%A0%E9%9B%AA%E4%BA%86) — 1141.3万
+6. [等一场十二月的奇迹](https://www.douyin.com/search/%E7%AD%89%E4%B8%80%E5%9C%BA%E5%8D%81%E4%BA%8C%E6%9C%88%E7%9A%84%E5%A5%87%E8%BF%B9) — 1136.6万
+7. [非洲菊花环好出片](https://www.douyin.com/search/%E9%9D%9E%E6%B4%B2%E8%8F%8A%E8%8A%B1%E7%8E%AF%E5%A5%BD%E5%87%BA%E7%89%87) — 1127.9万
+8. [意甲卡利亚里vsAC米兰](https://www.douyin.com/search/%E6%84%8F%E7%94%B2%E5%8D%A1%E5%88%A9%E4%BA%9A%E9%87%8CvsAC%E7%B1%B3%E5%85%B0) — 1116.1万
+9. [航天员出舱为什么要抬着走](https://www.douyin.com/search/%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E6%8A%AC%E7%9D%80%E8%B5%B0) — 1084.2万
+10. [把繁荣主义带进冬天](https://www.douyin.com/search/%E6%8A%8A%E7%B9%81%E8%8D%A3%E4%B8%BB%E4%B9%89%E5%B8%A6%E8%BF%9B%E5%86%AC%E5%A4%A9) — 1066.9万
 
 ### 小红书
 
