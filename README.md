@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-11-30 15:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-11-30 16:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -23,8 +23,8 @@
 6. [中国男篮致歉](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E8%87%B4%E6%AD%89%23) — 112.1万 · 新
 7. [建议大家要多交低熵体朋友](https://s.weibo.com/weibo?q=%23%E5%BB%BA%E8%AE%AE%E5%A4%A7%E5%AE%B6%E8%A6%81%E5%A4%9A%E4%BA%A4%E4%BD%8E%E7%86%B5%E4%BD%93%E6%9C%8B%E5%8F%8B%23) — 111.7万 · 新
 8. [05后女大学生反向代购月入6万多](https://s.weibo.com/weibo?q=%2305%E5%90%8E%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%8F%8D%E5%90%91%E4%BB%A3%E8%B4%AD%E6%9C%88%E5%85%A56%E4%B8%87%E5%A4%9A%23) — 109.9万 · 新
-9. [神舟二十三号返回全记录](https://s.weibo.com/weibo?q=%23%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%85%A8%E8%AE%B0%E5%BD%95%23) — 102.5万
-10. [伊能静 我谁也不站](https://s.weibo.com/weibo?q=%E4%BC%8A%E8%83%BD%E9%9D%99+%E6%88%91%E8%B0%81%E4%B9%9F%E4%B8%8D%E7%AB%99) — 95.2万 · 新
+9. [一元人民币上的贵州女子已经66岁](https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%85%83%E4%BA%BA%E6%B0%91%E5%B8%81%E4%B8%8A%E7%9A%84%E8%B4%B5%E5%B7%9E%E5%A5%B3%E5%AD%90%E5%B7%B2%E7%BB%8F66%E5%B2%81%23) — 109.6万 · 新
+10. [神舟二十三号返回全记录](https://s.weibo.com/weibo?q=%23%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%85%A8%E8%AE%B0%E5%BD%95%23) — 102.5万
 
 ### 抖音
 
