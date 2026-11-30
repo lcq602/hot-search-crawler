@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-01 05:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-01 06:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -19,17 +19,17 @@
 2. [Bin和Knight休息](https://s.weibo.com/weibo?q=%23Bin%E5%92%8CKnight%E4%BC%91%E6%81%AF%23) — 67.4万 · 新
 3. [宪法点亮生活](https://s.weibo.com/weibo?q=%23%E5%AE%AA%E6%B3%95%E7%82%B9%E4%BA%AE%E7%94%9F%E6%B4%BB%23) — 54.1万
 4. [suk采访](https://s.weibo.com/weibo?q=%23suk%E9%87%87%E8%AE%BF%23) — 49.6万 · 新
-5. [非遗大会首次在中国举办](https://s.weibo.com/weibo?q=%23%E9%9D%9E%E9%81%97%E5%A4%A7%E4%BC%9A%E9%A6%96%E6%AC%A1%E5%9C%A8%E4%B8%AD%E5%9B%BD%E4%B8%BE%E5%8A%9E%23) — 34万
-6. [伞兵ob到suk说可能退役的时候](https://s.weibo.com/weibo?q=%23%E4%BC%9E%E5%85%B5ob%E5%88%B0suk%E8%AF%B4%E5%8F%AF%E8%83%BD%E9%80%80%E5%BD%B9%E7%9A%84%E6%97%B6%E5%80%99%23) — 31.8万 · 新
-7. [wbg无缘复活赛](https://s.weibo.com/weibo?q=%23wbg%E6%97%A0%E7%BC%98%E5%A4%8D%E6%B4%BB%E8%B5%9B%23) — 31.2万 · 新
-8. [白小纯真显化成功了](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9C%9F%E6%98%BE%E5%8C%96%E6%88%90%E5%8A%9F%E4%BA%86%23) — 31.2万 · 新
-9. [越来越多人站厉娜了](https://s.weibo.com/weibo?q=%23%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E4%BA%BA%E7%AB%99%E5%8E%89%E5%A8%9C%E4%BA%86%23) — 31.1万 · 热
-10. [感觉许飞也是一直在表演感情](https://s.weibo.com/weibo?q=%23%E6%84%9F%E8%A7%89%E8%AE%B8%E9%A3%9E%E4%B9%9F%E6%98%AF%E4%B8%80%E7%9B%B4%E5%9C%A8%E8%A1%A8%E6%BC%94%E6%84%9F%E6%83%85%23) — 30.5万 · 新
+5. [腿式机器人出口管制](https://s.weibo.com/weibo?q=%E8%85%BF%E5%BC%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6) — 38.9万
+6. [非遗大会首次在中国举办](https://s.weibo.com/weibo?q=%23%E9%9D%9E%E9%81%97%E5%A4%A7%E4%BC%9A%E9%A6%96%E6%AC%A1%E5%9C%A8%E4%B8%AD%E5%9B%BD%E4%B8%BE%E5%8A%9E%23) — 34万
+7. [伞兵ob到suk说可能退役的时候](https://s.weibo.com/weibo?q=%23%E4%BC%9E%E5%85%B5ob%E5%88%B0suk%E8%AF%B4%E5%8F%AF%E8%83%BD%E9%80%80%E5%BD%B9%E7%9A%84%E6%97%B6%E5%80%99%23) — 31.8万 · 新
+8. [wbg无缘复活赛](https://s.weibo.com/weibo?q=%23wbg%E6%97%A0%E7%BC%98%E5%A4%8D%E6%B4%BB%E8%B5%9B%23) — 31.2万 · 新
+9. [白小纯真显化成功了](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9C%9F%E6%98%BE%E5%8C%96%E6%88%90%E5%8A%9F%E4%BA%86%23) — 31.2万 · 新
+10. [越来越多人站厉娜了](https://s.weibo.com/weibo?q=%23%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E4%BA%BA%E7%AB%99%E5%8E%89%E5%A8%9C%E4%BA%86%23) — 31.1万 · 热
 
 ### 抖音
 
 1. [摄影师拍到神舟返回绝美画面](https://www.douyin.com/search/%E6%91%84%E5%BD%B1%E5%B8%88%E6%8B%8D%E5%88%B0%E7%A5%9E%E8%88%9F%E8%BF%94%E5%9B%9E%E7%BB%9D%E7%BE%8E%E7%94%BB%E9%9D%A2) — 1209.9万
-2. [西班牙首相桑切斯承认败选](https://www.douyin.com/search/%E8%A5%BF%E7%8F%AD%E7%89%99%E9%A6%96%E7%9B%B8%E6%A1%91%E5%88%87%E6%96%AF%E6%89%BF%E8%AE%A4%E8%B4%A5%E9%80%89) — 1204.1万
+2. [西班牙首相桑切斯承认败选](https://www.douyin.com/search/%E8%A5%BF%E7%8F%AD%E7%89%99%E9%A6%96%E7%9B%B8%E6%A1%91%E5%88%87%E6%96%AF%E6%89%BF%E8%AE%A4%E8%B4%A5%E9%80%89) — 1208.5万
 3. [晒晒我的年度宝藏好物](https://www.douyin.com/search/%E6%99%92%E6%99%92%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%AE%9D%E8%97%8F%E5%A5%BD%E7%89%A9) — 1183.6万
 4. [宪法点亮生活](https://www.douyin.com/search/%E5%AE%AA%E6%B3%95%E7%82%B9%E4%BA%AE%E7%94%9F%E6%B4%BB) — 1177.7万
 5. [等一场十二月的奇迹](https://www.douyin.com/search/%E7%AD%89%E4%B8%80%E5%9C%BA%E5%8D%81%E4%BA%8C%E6%9C%88%E7%9A%84%E5%A5%87%E8%BF%B9) — 1136.6万
