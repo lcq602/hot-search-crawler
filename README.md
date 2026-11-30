@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-11-30 22:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-11-30 23:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
