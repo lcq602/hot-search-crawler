@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-01 03:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-01 04:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -31,13 +31,13 @@
 1. [摄影师拍到神舟返回绝美画面](https://www.douyin.com/search/%E6%91%84%E5%BD%B1%E5%B8%88%E6%8B%8D%E5%88%B0%E7%A5%9E%E8%88%9F%E8%BF%94%E5%9B%9E%E7%BB%9D%E7%BE%8E%E7%94%BB%E9%9D%A2) — 1209.9万
 2. [晒晒我的年度宝藏好物](https://www.douyin.com/search/%E6%99%92%E6%99%92%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%AE%9D%E8%97%8F%E5%A5%BD%E7%89%A9) — 1183.6万
 3. [宪法点亮生活](https://www.douyin.com/search/%E5%AE%AA%E6%B3%95%E7%82%B9%E4%BA%AE%E7%94%9F%E6%B4%BB) — 1177.7万
-4. [非洲菊花环好出片](https://www.douyin.com/search/%E9%9D%9E%E6%B4%B2%E8%8F%8A%E8%8A%B1%E7%8E%AF%E5%A5%BD%E5%87%BA%E7%89%87) — 1127.9万
-5. [意甲卡利亚里vsAC米兰](https://www.douyin.com/search/%E6%84%8F%E7%94%B2%E5%8D%A1%E5%88%A9%E4%BA%9A%E9%87%8CvsAC%E7%B1%B3%E5%85%B0) — 1116.1万
-6. [贵州茅台回应张雪了](https://www.douyin.com/search/%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%E5%9B%9E%E5%BA%94%E5%BC%A0%E9%9B%AA%E4%BA%86) — 1110.2万
-7. [等一场十二月的奇迹](https://www.douyin.com/search/%E7%AD%89%E4%B8%80%E5%9C%BA%E5%8D%81%E4%BA%8C%E6%9C%88%E7%9A%84%E5%A5%87%E8%BF%B9) — 1110.1万
-8. [把繁荣主义带进冬天](https://www.douyin.com/search/%E6%8A%8A%E7%B9%81%E8%8D%A3%E4%B8%BB%E4%B9%89%E5%B8%A6%E8%BF%9B%E5%86%AC%E5%A4%A9) — 1066.9万
-9. [冬天属于短外套还是长外套](https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E5%B1%9E%E4%BA%8E%E7%9F%AD%E5%A4%96%E5%A5%97%E8%BF%98%E6%98%AF%E9%95%BF%E5%A4%96%E5%A5%97) — 944.2万
-10. [冬日户外穿搭日记](https://www.douyin.com/search/%E5%86%AC%E6%97%A5%E6%88%B7%E5%A4%96%E7%A9%BF%E6%90%AD%E6%97%A5%E8%AE%B0) — 939.3万
+4. [西班牙首相桑切斯承认败选](https://www.douyin.com/search/%E8%A5%BF%E7%8F%AD%E7%89%99%E9%A6%96%E7%9B%B8%E6%A1%91%E5%88%87%E6%96%AF%E6%89%BF%E8%AE%A4%E8%B4%A5%E9%80%89) — 1173万
+5. [非洲菊花环好出片](https://www.douyin.com/search/%E9%9D%9E%E6%B4%B2%E8%8F%8A%E8%8A%B1%E7%8E%AF%E5%A5%BD%E5%87%BA%E7%89%87) — 1127.9万
+6. [意甲卡利亚里vsAC米兰](https://www.douyin.com/search/%E6%84%8F%E7%94%B2%E5%8D%A1%E5%88%A9%E4%BA%9A%E9%87%8CvsAC%E7%B1%B3%E5%85%B0) — 1116.1万
+7. [贵州茅台回应张雪了](https://www.douyin.com/search/%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%E5%9B%9E%E5%BA%94%E5%BC%A0%E9%9B%AA%E4%BA%86) — 1110.2万
+8. [等一场十二月的奇迹](https://www.douyin.com/search/%E7%AD%89%E4%B8%80%E5%9C%BA%E5%8D%81%E4%BA%8C%E6%9C%88%E7%9A%84%E5%A5%87%E8%BF%B9) — 1110.1万
+9. [把繁荣主义带进冬天](https://www.douyin.com/search/%E6%8A%8A%E7%B9%81%E8%8D%A3%E4%B8%BB%E4%B9%89%E5%B8%A6%E8%BF%9B%E5%86%AC%E5%A4%A9) — 1066.9万
+10. [冬天属于短外套还是长外套](https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E5%B1%9E%E4%BA%8E%E7%9F%AD%E5%A4%96%E5%A5%97%E8%BF%98%E6%98%AF%E9%95%BF%E5%A4%96%E5%A5%97) — 944.2万
 
 ### 小红书
 
