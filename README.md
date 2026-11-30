@@ -11,29 +11,29 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-01 00:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-01 01:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [失主向迪士尼捡14万戒指者道歉](https://s.weibo.com/weibo?q=%23%E5%A4%B1%E4%B8%BB%E5%90%91%E8%BF%AA%E5%A3%AB%E5%B0%BC%E6%8D%A114%E4%B8%87%E6%88%92%E6%8C%87%E8%80%85%E9%81%93%E6%AD%89%23) — 92.1万 · 热
 2. [Bin和Knight休息](https://s.weibo.com/weibo?q=%23Bin%E5%92%8CKnight%E4%BC%91%E6%81%AF%23) — 67.4万 · 新
 3. [宪法点亮生活](https://s.weibo.com/weibo?q=%23%E5%AE%AA%E6%B3%95%E7%82%B9%E4%BA%AE%E7%94%9F%E6%B4%BB%23) — 54.1万
-4. [白小纯真显化成功了](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9C%9F%E6%98%BE%E5%8C%96%E6%88%90%E5%8A%9F%E4%BA%86%23) — 31.2万 · 新
-5. [曝JackeyLove暂别赛场](https://s.weibo.com/weibo?q=%23%E6%9B%9DJackeyLove%E6%9A%82%E5%88%AB%E8%B5%9B%E5%9C%BA%23) — 29.5万
-6. [wbg无缘复活赛](https://s.weibo.com/weibo?q=%23wbg%E6%97%A0%E7%BC%98%E5%A4%8D%E6%B4%BB%E8%B5%9B%23) — 28.4万 · 新
-7. [王者孙膑玩法升级爆料](https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%85%E5%AD%99%E8%86%91%E7%8E%A9%E6%B3%95%E5%8D%87%E7%BA%A7%E7%88%86%E6%96%99%23) — 26万 · 新
-8. [王者伽罗新增法阵位移机制](https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%85%E4%BC%BD%E7%BD%97%E6%96%B0%E5%A2%9E%E6%B3%95%E9%98%B5%E4%BD%8D%E7%A7%BB%E6%9C%BA%E5%88%B6%23) — 26万
-9. [被白敬亭工作室这句英文笑到](https://s.weibo.com/weibo?q=%23%E8%A2%AB%E7%99%BD%E6%95%AC%E4%BA%AD%E5%B7%A5%E4%BD%9C%E5%AE%A4%E8%BF%99%E5%8F%A5%E8%8B%B1%E6%96%87%E7%AC%91%E5%88%B0%23) — 25.7万 · 综艺
-10. [后会友期影视化备案](https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%BD%B1%E8%A7%86%E5%8C%96%E5%A4%87%E6%A1%88%23) — 25.7万 · 综艺
+4. [suk采访](https://s.weibo.com/weibo?q=%23suk%E9%87%87%E8%AE%BF%23) — 49.6万 · 新
+5. [非遗大会首次在中国举办](https://s.weibo.com/weibo?q=%23%E9%9D%9E%E9%81%97%E5%A4%A7%E4%BC%9A%E9%A6%96%E6%AC%A1%E5%9C%A8%E4%B8%AD%E5%9B%BD%E4%B8%BE%E5%8A%9E%23) — 34万
+6. [伞兵ob到suk说可能退役的时候](https://s.weibo.com/weibo?q=%23%E4%BC%9E%E5%85%B5ob%E5%88%B0suk%E8%AF%B4%E5%8F%AF%E8%83%BD%E9%80%80%E5%BD%B9%E7%9A%84%E6%97%B6%E5%80%99%23) — 31.8万 · 新
+7. [wbg无缘复活赛](https://s.weibo.com/weibo?q=%23wbg%E6%97%A0%E7%BC%98%E5%A4%8D%E6%B4%BB%E8%B5%9B%23) — 31.2万 · 新
+8. [白小纯真显化成功了](https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9C%9F%E6%98%BE%E5%8C%96%E6%88%90%E5%8A%9F%E4%BA%86%23) — 31.2万 · 新
+9. [越来越多人站厉娜了](https://s.weibo.com/weibo?q=%23%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E4%BA%BA%E7%AB%99%E5%8E%89%E5%A8%9C%E4%BA%86%23) — 31.1万 · 热
+10. [感觉许飞也是一直在表演感情](https://s.weibo.com/weibo?q=%23%E6%84%9F%E8%A7%89%E8%AE%B8%E9%A3%9E%E4%B9%9F%E6%98%AF%E4%B8%80%E7%9B%B4%E5%9C%A8%E8%A1%A8%E6%BC%94%E6%84%9F%E6%83%85%23) — 30.5万 · 新
 
 ### 抖音
 
-1. [摄影师拍到神舟返回绝美画面](https://www.douyin.com/search/%E6%91%84%E5%BD%B1%E5%B8%88%E6%8B%8D%E5%88%B0%E7%A5%9E%E8%88%9F%E8%BF%94%E5%9B%9E%E7%BB%9D%E7%BE%8E%E7%94%BB%E9%9D%A2) — 1207万
+1. [摄影师拍到神舟返回绝美画面](https://www.douyin.com/search/%E6%91%84%E5%BD%B1%E5%B8%88%E6%8B%8D%E5%88%B0%E7%A5%9E%E8%88%9F%E8%BF%94%E5%9B%9E%E7%BB%9D%E7%BE%8E%E7%94%BB%E9%9D%A2) — 1208.1万
 2. [晒晒我的年度宝藏好物](https://www.douyin.com/search/%E6%99%92%E6%99%92%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%AE%9D%E8%97%8F%E5%A5%BD%E7%89%A9) — 1183.6万
 3. [宪法点亮生活](https://www.douyin.com/search/%E5%AE%AA%E6%B3%95%E7%82%B9%E4%BA%AE%E7%94%9F%E6%B4%BB) — 1177.7万
 4. [非洲菊花环好出片](https://www.douyin.com/search/%E9%9D%9E%E6%B4%B2%E8%8F%8A%E8%8A%B1%E7%8E%AF%E5%A5%BD%E5%87%BA%E7%89%87) — 1127.9万
-5. [把繁荣主义带进冬天](https://www.douyin.com/search/%E6%8A%8A%E7%B9%81%E8%8D%A3%E4%B8%BB%E4%B9%89%E5%B8%A6%E8%BF%9B%E5%86%AC%E5%A4%A9) — 1066.9万
-6. [贵州茅台回应张雪了](https://www.douyin.com/search/%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%E5%9B%9E%E5%BA%94%E5%BC%A0%E9%9B%AA%E4%BA%86) — 1060万
+5. [贵州茅台回应张雪了](https://www.douyin.com/search/%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%E5%9B%9E%E5%BA%94%E5%BC%A0%E9%9B%AA%E4%BA%86) — 1110.2万
+6. [把繁荣主义带进冬天](https://www.douyin.com/search/%E6%8A%8A%E7%B9%81%E8%8D%A3%E4%B8%BB%E4%B9%89%E5%B8%A6%E8%BF%9B%E5%86%AC%E5%A4%A9) — 1066.9万
 7. [冬天属于短外套还是长外套](https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E5%B1%9E%E4%BA%8E%E7%9F%AD%E5%A4%96%E5%A5%97%E8%BF%98%E6%98%AF%E9%95%BF%E5%A4%96%E5%A5%97) — 944.2万
 8. [冬日户外穿搭日记](https://www.douyin.com/search/%E5%86%AC%E6%97%A5%E6%88%B7%E5%A4%96%E7%A9%BF%E6%90%AD%E6%97%A5%E8%AE%B0) — 939.3万
 9. [航天员出舱为什么要抬着走](https://www.douyin.com/search/%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E6%8A%AC%E7%9D%80%E8%B5%B0) — 938.9万
