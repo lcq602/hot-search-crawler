@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-01T14:25:32.969848012+08:00",
+  "timezone": "Asia/Shanghai",
+  "boards": [
+    {
+      "platform": "weibo",
+      "name": "微博",
+      "ok": true,
+      "fetched_at": "2026-12-01T14:25:34.083596643+08:00",
+      "elapsed_ms": 1113,
+      "items": [
+        {
+          "rank": 1,
+          "title": "41岁HIV感染者全网征婚想生子",
+          "url": "https://s.weibo.com/weibo?q=%2341%E5%B2%81HIV%E6%84%9F%E6%9F%93%E8%80%85%E5%85%A8%E7%BD%91%E5%BE%81%E5%A9%9A%E6%83%B3%E7%94%9F%E5%AD%90%23",
+          "hot": 1625564,
+          "tag": "新"
+        },
+        {
+          "rank": 2,
+          "title": "星光大赏首批阵容官宣",
+          "url": "https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%A6%96%E6%89%B9%E9%98%B5%E5%AE%B9%E5%AE%98%E5%AE%A3",
+          "hot": 1026315,
+          "tag": "沸"
+        },
+        {
+          "rank": 3,
+          "title": "第21届非遗大会开幕",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%AC%AC21%E5%B1%8A%E9%9D%9E%E9%81%97%E5%A4%A7%E4%BC%9A%E5%BC%80%E5%B9%95%23",
+          "hot": 840180
+        },
+        {
+          "rank": 4,
+          "title": "娃哈哈员工称工资从6000多降到400多",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A8%83%E5%93%88%E5%93%88%E5%91%98%E5%B7%A5%E7%A7%B0%E5%B7%A5%E8%B5%84%E4%BB%8E6000%E5%A4%9A%E9%99%8D%E5%88%B0400%E5%A4%9A%23",
+          "hot": 778782,
+          "tag": "新"
+        },
+        {
+          "rank": 5,
+          "title": "小米汽车手机涨价",
+          "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A6%E6%89%8B%E6%9C%BA%E6%B6%A8%E4%BB%B7",
+          "hot": 556209,
+          "tag": "新"
+        },
+        {
+          "rank": 6,
+          "title": "日本月台推人致死男子供述作案动机",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E6%9C%88%E5%8F%B0%E6%8E%A8%E4%BA%BA%E8%87%B4%E6%AD%BB%E7%94%B7%E5%AD%90%E4%BE%9B%E8%BF%B0%E4%BD%9C%E6%A1%88%E5%8A%A8%E6%9C%BA%23",
+          "hot": 510370,
+          "tag": "新"
+        },
+        {
+          "rank": 7,
+          "title": "稀土",
+          "url": "https://s.weibo.com/weibo?q=%E7%A8%80%E5%9C%9F",
+          "hot": 509638,
+          "tag": "新"
+        },
+        {
+          "rank": 8,
+          "title": "iPhone18 9GB内存引吐槽",
+          "url": "https://s.weibo.com/weibo?q=iPhone18+9GB%E5%86%85%E5%AD%98%E5%BC%95%E5%90%90%E6%A7%BD",
+          "hot": 437537,
+          "tag": "新"
+        },
+        {
+          "rank": 9,
+          "title": "王楚钦孙颖莎vs朴康贤金娜英",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AD%99%E9%A2%96%E8%8E%8Evs%E6%9C%B4%E5%BA%B7%E8%B4%A4%E9%87%91%E5%A8%9C%E8%8B%B1",
+          "hot": 352972,
+          "tag": "新"
+        },
+        {
+          "rank": 10,
+          "title": "刘耀文张真源严浩翔本名时代少年团",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E8%80%80%E6%96%87%E5%BC%A0%E7%9C%9F%E6%BA%90%E4%B8%A5%E6%B5%A9%E7%BF%94%E6%9C%AC%E5%90%8D%E6%97%B6%E4%BB%A3%E5%B0%91%E5%B9%B4%E5%9B%A2%23",
+          "hot": 351740,
+          "tag": "综艺"
+        },
+        {
+          "rank": 11,
+          "title": "郑中基宣布离婚",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E4%B8%AD%E5%9F%BA%E5%AE%A3%E5%B8%83%E7%A6%BB%E5%A9%9A%23",
+          "hot": 335395,
+          "tag": "新"
+        },
+        {
+          "rank": 12,
+          "title": "厉娜澄清后评论区",
+          "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E6%BE%84%E6%B8%85%E5%90%8E%E8%AF%84%E8%AE%BA%E5%8C%BA",
+          "hot": 326579
+        },
+        {
+          "rank": 13,
+          "title": "王耀庆被曝离婚仅托人别追问",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E8%80%80%E5%BA%86%E8%A2%AB%E6%9B%9D%E7%A6%BB%E5%A9%9A%E4%BB%85%E6%89%98%E4%BA%BA%E5%88%AB%E8%BF%BD%E9%97%AE",
+          "hot": 323781,
+          "tag": "热"
+        },
+        {
+          "rank": 14,
+          "title": "杨利伟首飞26秒以为要牺牲",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E5%88%A9%E4%BC%9F%E9%A6%96%E9%A3%9E26%E7%A7%92%E4%BB%A5%E4%B8%BA%E8%A6%81%E7%89%BA%E7%89%B2",
+          "hot": 316143
+        },
+        {
+          "rank": 15,
+          "title": "曝姚琛和女友聊天记录",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%A7%9A%E7%90%9B%E5%92%8C%E5%A5%B3%E5%8F%8B%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95%23",
+          "hot": 315918
+        },
+        {
+          "rank": 16,
+          "title": "王力宏称孩子出生那天情绪消耗极大",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%8A%9B%E5%AE%8F%E7%A7%B0%E5%AD%A9%E5%AD%90%E5%87%BA%E7%94%9F%E9%82%A3%E5%A4%A9%E6%83%85%E7%BB%AA%E6%B6%88%E8%80%97%E6%9E%81%E5%A4%A7",
+          "hot": 315262,
+          "tag": "热"
+        },
+        {
+          "rank": 17,
+          "title": "咸鱼飞升",
+          "url": "https://s.weibo.com/weibo?q=%E5%92%B8%E9%B1%BC%E9%A3%9E%E5%8D%87",
+          "hot": 314876,
+          "tag": "新"
+        },
+        {
+          "rank": 18,
+          "title": "未来找工作要带体力劳动",
+          "url": "https://s.weibo.com/weibo?q=%E6%9C%AA%E6%9D%A5%E6%89%BE%E5%B7%A5%E4%BD%9C%E8%A6%81%E5%B8%A6%E4%BD%93%E5%8A%9B%E5%8A%B3%E5%8A%A8",
+          "hot": 314518,
+          "tag": "新"
+        },
+        {
+          "rank": 19,
+          "title": "坏回暖",
+          "url": "https://s.weibo.com/weibo?q=%E5%9D%8F%E5%9B%9E%E6%9A%96",
+          "hot": 314065,
+          "tag": "新"
+        },
+        {
+          "rank": 20,
+          "title": "天安门广场挂起中朝两国国旗",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA%E6%8C%82%E8%B5%B7%E4%B8%AD%E6%9C%9D%E4%B8%A4%E5%9B%BD%E5%9B%BD%E6%97%97%23",
+          "hot": 313901,
+          "tag": "新"
+        }
+      ]
+    },
+    {
+      "platform": "douyin",
+      "name": "抖音",
+      "ok": true,
+      "fetched_at": "2026-12-01T14:25:34.558841197+08:00",
+      "elapsed_ms": 1588,
+      "items": [
+        {
+          "rank": 1,
+          "title": "金正恩抵达北京",
+          "url": "https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC",
+          "hot": 12053290,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796105617,
+            "label": 1,
+            "sentence_id": "2774189",
+            "video_count": 4
+          }
+        },
+        {
+          "rank": 2,
+          "title": "让世界见识到中餐的厉害",
+          "url": "https://www.douyin.com/search/%E8%AE%A9%E4%B8%96%E7%95%8C%E8%A7%81%E8%AF%86%E5%88%B0%E4%B8%AD%E9%A4%90%E7%9A%84%E5%8E%89%E5%AE%B3",
+          "hot": 11650245,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796095104,
+            "label": 8,
+            "sentence_id": "2773822",
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 3,
+          "title": "前10月我国交通出行573.7亿人次",
+          "url": "https://www.douyin.com/search/%E5%89%8D10%E6%9C%88%E6%88%91%E5%9B%BD%E4%BA%A4%E9%80%9A%E5%87%BA%E8%A1%8C573.7%E4%BA%BF%E4%BA%BA%E6%AC%A1",
+          "hot": 11487603,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796092632,
+            "label": 3,
+            "sentence_id": "2773710",
+            "video_count": 1
+          }
+        },
+        {
+          "rank": 4,
+          "title": "丁俊晖击败卡特进16强",
+          "url": "https://www.douyin.com/search/%E4%B8%81%E4%BF%8A%E6%99%96%E5%87%BB%E8%B4%A5%E5%8D%A1%E7%89%B9%E8%BF%9B16%E5%BC%BA",
+          "hot": 11268767,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796079851,
+            "label": 3,
+            "sentence_id": "2773420",
+            "video_count": 13
+          }
+        },
+        {
+          "rank": 5,
+          "title": "火箭110:105战胜湖人",
+          "url": "https://www.douyin.com/search/%E7%81%AB%E7%AE%AD110:105%E6%88%98%E8%83%9C%E6%B9%96%E4%BA%BA",
+          "hot": 10549381,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796095377,
+            "sentence_id": "2773827",
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 6,
+          "title": "等一场十二月的奇迹",
+          "url": "https://www.douyin.com/search/%E7%AD%89%E4%B8%80%E5%9C%BA%E5%8D%81%E4%BA%8C%E6%9C%88%E7%9A%84%E5%A5%87%E8%BF%B9",
+          "hot": 10525914,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796047023,
+            "label": 3,
+            "sentence_id": "2773360",
+            "video_count": 6
+          }
+        },
+        {
+          "rank": 7,
+          "title": "XLG官宣ZmjjKK加入",
+          "url": "https://www.douyin.com/search/XLG%E5%AE%98%E5%AE%A3ZmjjKK%E5%8A%A0%E5%85%A5",
+          "hot": 9385193,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796098759,
+            "label": 1,
+            "sentence_id": "2773945",
+            "video_count": 2
+          }
+        },
+        {
+          "rank": 8,
+          "title": "小米YU7GT官宣将涨价",
+          "url": "https://www.douyin.com/search/%E5%B0%8F%E7%B1%B3YU7GT%E5%AE%98%E5%AE%A3%E5%B0%86%E6%B6%A8%E4%BB%B7",
+          "hot": 9300343,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796092731,
+            "sentence_id": "2773715",
+            "video_count": 5
+          }
+        },
+        {
+          "rank": 9,
+          "title": "U17国足今晚迎战塞尔维亚",
+          "url": "https://www.douyin.com/search/U17%E5%9B%BD%E8%B6%B3%E4%BB%8A%E6%99%9A%E8%BF%8E%E6%88%98%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A",
+          "hot": 9298906,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796092726,
+            "sentence_id": "2773713",
+            "video_count": 5
+          }
+        },
+        {
+          "rank": 10,
+          "title": "2026年最后一个月来了",
+          "url": "https://www.douyin.com/search/2026%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E4%B8%AA%E6%9C%88%E6%9D%A5%E4%BA%86",
+          "hot": 9210721,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796081201,
+            "sentence_id": "2773434",
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 11,
+          "title": "非洲菊花环好出片",
+          "url": "https://www.douyin.com/search/%E9%9D%9E%E6%B4%B2%E8%8F%8A%E8%8A%B1%E7%8E%AF%E5%A5%BD%E5%87%BA%E7%89%87",
+          "hot": 9180634,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796018746,
+            "sentence_id": "2772330",
+            "video_count": 5
+          }
+        },
+        {
+          "rank": 12,
+          "title": "晒晒我的年度宝藏好物",
+          "url": "https://www.douyin.com/search/%E6%99%92%E6%99%92%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%AE%9D%E8%97%8F%E5%A5%BD%E7%89%A9",
+          "hot": 8822331,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796019700,
+            "label": 5,
+            "sentence_id": "2772358",
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 13,
+          "title": "赵怀真玩法升级爆料",
+          "url": "https://www.douyin.com/search/%E8%B5%B5%E6%80%80%E7%9C%9F%E7%8E%A9%E6%B3%95%E5%8D%87%E7%BA%A7%E7%88%86%E6%96%99",
+          "hot": 7986571,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796044105,
+            "sentence_id": "2773299",
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 14,
+          "title": "把繁荣主义带进冬天",
+          "url": "https://www.douyin.com/search/%E6%8A%8A%E7%B9%81%E8%8D%A3%E4%B8%BB%E4%B9%89%E5%B8%A6%E8%BF%9B%E5%86%AC%E5%A4%A9",
+          "hot": 7924068,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796005608,
+            "sentence_id": "2771866",
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 15,
+          "title": "金正恩访华",
+          "url": "https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E5%8D%8E",
+          "hot": 7811556,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796000535,
+            "sentence_id": "2771692",
+            "video_count": 14
+          }
+        },
+        {
+          "rank": 16,
+          "title": "即将迎来2026年盛大退场",
+          "url": "https://www.douyin.com/search/%E5%8D%B3%E5%B0%86%E8%BF%8E%E6%9D%A52026%E5%B9%B4%E7%9B%9B%E5%A4%A7%E9%80%80%E5%9C%BA",
+          "hot": 7774054,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796008861,
+            "label": 9,
+            "sentence_id": "2772007",
+            "video_count": 5
+          }
+        },
+        {
+          "rank": 17,
+          "title": "张杰跨年演唱会官宣",
+          "url": "https://www.douyin.com/search/%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%AE%98%E5%AE%A3",
+          "hot": 7763867,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796102744,
+            "label": 1,
+            "sentence_id": "2774099",
+            "video_count": 1
+          }
+        },
+        {
+          "rank": 18,
+          "title": "正式确诊为马天宇",
+          "url": "https://www.douyin.com/search/%E6%AD%A3%E5%BC%8F%E7%A1%AE%E8%AF%8A%E4%B8%BA%E9%A9%AC%E5%A4%A9%E5%AE%87",
+          "hot": 7759542,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796026629,
+            "label": 9,
+            "sentence_id": "2772673",
+            "video_count": 10
+          }
+        },
+        {
+          "rank": 19,
+          "title": "云初令定档",
+          "url": "https://www.douyin.com/search/%E4%BA%91%E5%88%9D%E4%BB%A4%E5%AE%9A%E6%A1%A3",
+          "hot": 7746507,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796092938,
+            "label": 8,
+            "sentence_id": "2773726",
+            "video_count": 3
+          }
+        },
+        {
+          "rank": 20,
+          "title": "成毅破万福利手势舞上新了",
+          "url": "https://www.douyin.com/search/%E6%88%90%E6%AF%85%E7%A0%B4%E4%B8%87%E7%A6%8F%E5%88%A9%E6%89%8B%E5%8A%BF%E8%88%9E%E4%B8%8A%E6%96%B0%E4%BA%86",
+          "hot": 7743970,
+          "extra": {
+            "discuss_video_count": 1,
+            "event_time": 1796042719,
+            "label": 8,
+            "sentence_id": "2773265",
+            "video_count": 1
+          }
+        }
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "name": "小红书",
+      "ok": false,
+      "fetched_at": "2026-12-01T14:25:33.495575791+08:00",
+      "elapsed_ms": 525,
+      "error": "小红书热搜被限流: code=300013, msg=检测到异常访问，为保障账号安全本次访问已被限制，如有问题可提交反馈，我们会尽快解决",
+      "items": []
+    }
+  ]
+}
