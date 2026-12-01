@@ -11,20 +11,20 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-01 19:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-01 20:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [41岁HIV感染者全网征婚想生子](https://s.weibo.com/weibo?q=%2341%E5%B2%81HIV%E6%84%9F%E6%9F%93%E8%80%85%E5%85%A8%E7%BD%91%E5%BE%81%E5%A9%9A%E6%83%B3%E7%94%9F%E5%AD%90%23) — 172.4万 · 新
 2. [孩子没生殖器涉事医院已成被执行人](https://s.weibo.com/weibo?q=%23%E5%AD%A9%E5%AD%90%E6%B2%A1%E7%94%9F%E6%AE%96%E5%99%A8%E6%B6%89%E4%BA%8B%E5%8C%BB%E9%99%A2%E5%B7%B2%E6%88%90%E8%A2%AB%E6%89%A7%E8%A1%8C%E4%BA%BA%23) — 150.2万 · 新
-3. [孩子出生没生殖器医院判赔11万](https://s.weibo.com/weibo?q=%23%E5%AD%A9%E5%AD%90%E5%87%BA%E7%94%9F%E6%B2%A1%E7%94%9F%E6%AE%96%E5%99%A8%E5%8C%BB%E9%99%A2%E5%88%A4%E8%B5%9411%E4%B8%87%23) — 131万 · 新
-4. [上海地铁](https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81) — 129.2万 · 新
-5. [小米汽车](https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A6) — 121.8万 · 新
-6. [中餐申遗成功](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E9%A4%90%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F%23) — 113万 · 新
-7. [金正恩访华欢迎仪式](https://s.weibo.com/weibo?q=%23%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E5%8D%8E%E6%AC%A2%E8%BF%8E%E4%BB%AA%E5%BC%8F%23) — 112.9万 · 新
-8. [星光大赏 阵容](https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F+%E9%98%B5%E5%AE%B9) — 111.5万 · 新
-9. [12名师范生入职三月等来一句不能聘](https://s.weibo.com/weibo?q=%2312%E5%90%8D%E5%B8%88%E8%8C%83%E7%94%9F%E5%85%A5%E8%81%8C%E4%B8%89%E6%9C%88%E7%AD%89%E6%9D%A5%E4%B8%80%E5%8F%A5%E4%B8%8D%E8%83%BD%E8%81%98%23) — 108.2万 · 新
-10. [金正恩抵达北京](https://s.weibo.com/weibo?q=%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC) — 106.5万
+3. [转转就5090显卡回收道歉](https://s.weibo.com/weibo?q=%E8%BD%AC%E8%BD%AC%E5%B0%B15090%E6%98%BE%E5%8D%A1%E5%9B%9E%E6%94%B6%E9%81%93%E6%AD%89) — 134万 · 新
+4. [孩子出生没生殖器医院判赔11万](https://s.weibo.com/weibo?q=%23%E5%AD%A9%E5%AD%90%E5%87%BA%E7%94%9F%E6%B2%A1%E7%94%9F%E6%AE%96%E5%99%A8%E5%8C%BB%E9%99%A2%E5%88%A4%E8%B5%9411%E4%B8%87%23) — 131万 · 新
+5. [上海地铁](https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81) — 129.2万 · 新
+6. [小米汽车](https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A6) — 121.8万 · 新
+7. [中餐申遗成功](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E9%A4%90%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F%23) — 113万 · 新
+8. [金正恩访华欢迎仪式](https://s.weibo.com/weibo?q=%23%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E5%8D%8E%E6%AC%A2%E8%BF%8E%E4%BB%AA%E5%BC%8F%23) — 112.9万 · 新
+9. [星光大赏 阵容](https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F+%E9%98%B5%E5%AE%B9) — 111.5万 · 新
+10. [12名师范生入职三月等来一句不能聘](https://s.weibo.com/weibo?q=%2312%E5%90%8D%E5%B8%88%E8%8C%83%E7%94%9F%E5%85%A5%E8%81%8C%E4%B8%89%E6%9C%88%E7%AD%89%E6%9D%A5%E4%B8%80%E5%8F%A5%E4%B8%8D%E8%83%BD%E8%81%98%23) — 108.2万 · 新
 
 ### 抖音
 
