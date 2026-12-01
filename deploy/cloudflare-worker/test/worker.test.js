@@ -30,7 +30,7 @@ test("dispatchWorkflow posts to the workflow dispatch endpoint", async () => {
   assert.equal(calls[0].init.method, "POST");
   assert.equal(calls[0].init.headers.Authorization, "Bearer test-token");
   assert.equal(calls[0].init.headers.Accept, "application/vnd.github+json");
-  assert.deepEqual(JSON.parse(calls[0].init.body), { ref: "main" });
+  assert.deepEqual(JSON.parse(calls[0].init.body), { ref: "master" });
 });
 
 test("dispatchWorkflow sends an alert and throws on failure", async () => {

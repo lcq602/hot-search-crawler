@@ -1,6 +1,6 @@
 const REPO = "solarhell/hot-search-crawler";
 const API_BASE = "https://api.github.com";
-const REF = "main";
+const REF = "master";
 
 export const LIVE_CRON = "*/10 * * * *";
 export const ARCHIVE_CRON = "23 * * * *";

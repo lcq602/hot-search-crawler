@@ -103,13 +103,13 @@ npx wrangler secret put GITHUB_TOKEN
   Content-Type: application/json
   ```
 
-- Body：`{"ref":"main"}`
+- Body：`{"ref":"master"}`
 
 ### Job B：小时归档（每小时 :23）
 
 - URL：`https://api.github.com/repos/solarhell/hot-search-crawler/actions/workflows/crawl.yml/dispatches`
 - Headers 同上
-- Body：`{"ref":"main"}`
+- Body：`{"ref":"master"}`
 - Schedule：`23 * * * *`（cron-job.org 使用 UTC；北京时间是整点偏移，所以本地也是 :23）
 
 注意：cron-job.org 会忽略自定义 `User-Agent`，用它自己的 UA；30 秒超时；最近 50 次执行、响应体保留 2 天；连续失败 25 次会自动停用并邮件通知。

@@ -78,7 +78,7 @@ Cloudflare 控制台 → Workers & Pages → `hot-search-crawler-scheduler` → 
 
 ## 行为说明
 
-- 每次 cron 触发都会向 GitHub 发送一次 `workflow_dispatch`，body 为 `{"ref":"main"}`。
+- 每次 cron 触发都会向 GitHub 发送一次 `workflow_dispatch`，body 为 `{"ref":"master"}`。
 - GitHub 返回 4xx（401/403/404/422 等，429 除外）时调用 `controller.noRetry()`：token 过期、权限不足这类错误重试也不会成功，避免无效重试。
 - 5xx 和 429 会抛错，交给 Cloudflare 的重试策略处理。
 - 配置了 `ALERT_WEBHOOK_URL` 时，失败会向该地址 POST 一条 Slack 兼容消息；重试场景下可能收到多条。
