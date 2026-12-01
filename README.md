@@ -11,33 +11,33 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-02 00:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-02 01:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
 1. [杉杉来了赶上好时候了](https://s.weibo.com/weibo?q=%23%E6%9D%89%E6%9D%89%E6%9D%A5%E4%BA%86%E8%B5%B6%E4%B8%8A%E5%A5%BD%E6%97%B6%E5%80%99%E4%BA%86%23) — 93.6万 · 热
 2. [青稚淘汰榜第一](https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E6%B7%98%E6%B1%B0%E6%A6%9C%E7%AC%AC%E4%B8%80) — 67.1万
 3. [中国46项非遗位居世界第一](https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD46%E9%A1%B9%E9%9D%9E%E9%81%97%E4%BD%8D%E5%B1%85%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%23) — 51.7万
-4. [星光大赏](https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F) — 31.4万 · 盛典
-5. [转转就5090显卡回收道歉](https://s.weibo.com/weibo?q=%E8%BD%AC%E8%BD%AC%E5%B0%B15090%E6%98%BE%E5%8D%A1%E5%9B%9E%E6%94%B6%E9%81%93%E6%AD%89) — 28.3万
-6. [长相思曾连夜开会救杨紫梅林戏](https://s.weibo.com/weibo?q=%23%E9%95%BF%E7%9B%B8%E6%80%9D%E6%9B%BE%E8%BF%9E%E5%A4%9C%E5%BC%80%E4%BC%9A%E6%95%91%E6%9D%A8%E7%B4%AB%E6%A2%85%E6%9E%97%E6%88%8F%23) — 28.2万 · 剧集
-7. [U17国足vs塞尔维亚U17](https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3vs%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9AU17) — 27.8万
-8. [天霸青训](https://s.weibo.com/weibo?q=%E5%A4%A9%E9%9C%B8%E9%9D%92%E8%AE%AD) — 21.1万
-9. [男子突发脑梗自救捡回一命](https://s.weibo.com/weibo?q=%E7%94%B7%E5%AD%90%E7%AA%81%E5%8F%91%E8%84%91%E6%A2%97%E8%87%AA%E6%95%91%E6%8D%A1%E5%9B%9E%E4%B8%80%E5%91%BD) — 21万
-10. [湖南首例艾滋病感染者现状](https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E9%A6%96%E4%BE%8B%E8%89%BE%E6%BB%8B%E7%97%85%E6%84%9F%E6%9F%93%E8%80%85%E7%8E%B0%E7%8A%B6%23) — 20.9万 · 新
+4. [24岁女主播遭入室杀害知情人发声](https://s.weibo.com/weibo?q=%2324%E5%B2%81%E5%A5%B3%E4%B8%BB%E6%92%AD%E9%81%AD%E5%85%A5%E5%AE%A4%E6%9D%80%E5%AE%B3%E7%9F%A5%E6%83%85%E4%BA%BA%E5%8F%91%E5%A3%B0%23) — 34.5万 · 新
+5. [星光大赏](https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F) — 31.4万 · 盛典
+6. [神23载人飞行任务全回顾](https://s.weibo.com/weibo?q=%23%E7%A5%9E23%E8%BD%BD%E4%BA%BA%E9%A3%9E%E8%A1%8C%E4%BB%BB%E5%8A%A1%E5%85%A8%E5%9B%9E%E9%A1%BE%23) — 28.6万
+7. [转转就5090显卡回收道歉](https://s.weibo.com/weibo?q=%E8%BD%AC%E8%BD%AC%E5%B0%B15090%E6%98%BE%E5%8D%A1%E5%9B%9E%E6%94%B6%E9%81%93%E6%AD%89) — 28.3万
+8. [长相思曾连夜开会救杨紫梅林戏](https://s.weibo.com/weibo?q=%23%E9%95%BF%E7%9B%B8%E6%80%9D%E6%9B%BE%E8%BF%9E%E5%A4%9C%E5%BC%80%E4%BC%9A%E6%95%91%E6%9D%A8%E7%B4%AB%E6%A2%85%E6%9E%97%E6%88%8F%23) — 28.2万 · 剧集
+9. [U17国足vs塞尔维亚U17](https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3vs%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9AU17) — 27.8万
+10. [日本推人事件致3.8万人受影响](https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E6%8E%A8%E4%BA%BA%E4%BA%8B%E4%BB%B6%E8%87%B43.8%E4%B8%87%E4%BA%BA%E5%8F%97%E5%BD%B1%E5%93%8D%23) — 27.8万 · 新
 
 ### 抖音
 
-1. [U17世界杯国少2:4塞尔维亚](https://www.douyin.com/search/U17%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%BD%E5%B0%912:4%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A) — 1202.3万
+1. [U17世界杯国少2:4塞尔维亚](https://www.douyin.com/search/U17%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%BD%E5%B0%912:4%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A) — 1209.7万
 2. [“中餐”申遗成功](https://www.douyin.com/search/%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F) — 1172.8万
 3. [发展智能经济新形态新趋势](https://www.douyin.com/search/%E5%8F%91%E5%B1%95%E6%99%BA%E8%83%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%BD%A2%E6%80%81%E6%96%B0%E8%B6%8B%E5%8A%BF) — 1114.4万
 4. [亚冠北京国安0:1拉查武里](https://www.douyin.com/search/%E4%BA%9A%E5%86%A0%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%890:1%E6%8B%89%E6%9F%A5%E6%AD%A6%E9%87%8C) — 1113.2万
-5. [让世界见识到中餐的厉害](https://www.douyin.com/search/%E8%AE%A9%E4%B8%96%E7%95%8C%E8%A7%81%E8%AF%86%E5%88%B0%E4%B8%AD%E9%A4%90%E7%9A%84%E5%8E%89%E5%AE%B3) — 1028.6万
-6. [2026旅行最快乐瞬间](https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%9C%80%E5%BF%AB%E4%B9%90%E7%9E%AC%E9%97%B4) — 981.1万
-7. [被泉州提线木偶戏惊艳到了](https://www.douyin.com/search/%E8%A2%AB%E6%B3%89%E5%B7%9E%E6%8F%90%E7%BA%BF%E6%9C%A8%E5%81%B6%E6%88%8F%E6%83%8A%E8%89%B3%E5%88%B0%E4%BA%86) — 825.8万
-8. [固体草莓奶茶挖着吃好上头](https://www.douyin.com/search/%E5%9B%BA%E4%BD%93%E8%8D%89%E8%8E%93%E5%A5%B6%E8%8C%B6%E6%8C%96%E7%9D%80%E5%90%83%E5%A5%BD%E4%B8%8A%E5%A4%B4) — 821.4万
-9. [金正恩抵达北京](https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC) — 819.3万
-10. [上海地铁回应计次票无法激活](https://www.douyin.com/search/%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81%E5%9B%9E%E5%BA%94%E8%AE%A1%E6%AC%A1%E7%A5%A8%E6%97%A0%E6%B3%95%E6%BF%80%E6%B4%BB) — 791.4万
+5. [让世界见识到中餐的厉害](https://www.douyin.com/search/%E8%AE%A9%E4%B8%96%E7%95%8C%E8%A7%81%E8%AF%86%E5%88%B0%E4%B8%AD%E9%A4%90%E7%9A%84%E5%8E%89%E5%AE%B3) — 1089.1万
+6. [金正恩抵达北京](https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC) — 1021.1万
+7. [2026旅行最快乐瞬间](https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%9C%80%E5%BF%AB%E4%B9%90%E7%9E%AC%E9%97%B4) — 981.1万
+8. [被泉州提线木偶戏惊艳到了](https://www.douyin.com/search/%E8%A2%AB%E6%B3%89%E5%B7%9E%E6%8F%90%E7%BA%BF%E6%9C%A8%E5%81%B6%E6%88%8F%E6%83%8A%E8%89%B3%E5%88%B0%E4%BA%86) — 899.8万
+9. [固体草莓奶茶挖着吃好上头](https://www.douyin.com/search/%E5%9B%BA%E4%BD%93%E8%8D%89%E8%8E%93%E5%A5%B6%E8%8C%B6%E6%8C%96%E7%9D%80%E5%90%83%E5%A5%BD%E4%B8%8A%E5%A4%B4) — 898.5万
+10. [天赐杯子默队战胜TCG](https://www.douyin.com/search/%E5%A4%A9%E8%B5%90%E6%9D%AF%E5%AD%90%E9%BB%98%E9%98%9F%E6%88%98%E8%83%9CTCG) — 896.6万
 
 ### 小红书
 
