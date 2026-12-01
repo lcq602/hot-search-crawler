@@ -11,7 +11,7 @@
 **实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
 
 <!-- BEGIN HOTSEARCH -->
-> 数据更新于 **2026-12-02 04:24**（Asia/Shanghai），展示今日榜单前 10。
+> 数据更新于 **2026-12-02 05:24**（Asia/Shanghai），展示今日榜单前 10。
 
 ### 微博
 
@@ -33,9 +33,9 @@
 3. [2026旅行最快乐瞬间](https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%9C%80%E5%BF%AB%E4%B9%90%E7%9E%AC%E9%97%B4) — 1115.5万
 4. [发展智能经济新形态新趋势](https://www.douyin.com/search/%E5%8F%91%E5%B1%95%E6%99%BA%E8%83%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%BD%A2%E6%80%81%E6%96%B0%E8%B6%8B%E5%8A%BF) — 1114.4万
 5. [亚冠北京国安0:1拉查武里](https://www.douyin.com/search/%E4%BA%9A%E5%86%A0%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%890:1%E6%8B%89%E6%9F%A5%E6%AD%A6%E9%87%8C) — 1113.2万
-6. [让世界见识到中餐的厉害](https://www.douyin.com/search/%E8%AE%A9%E4%B8%96%E7%95%8C%E8%A7%81%E8%AF%86%E5%88%B0%E4%B8%AD%E9%A4%90%E7%9A%84%E5%8E%89%E5%AE%B3) — 1095.7万
-7. [金正恩抵达北京](https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC) — 1037.8万
-8. [被泉州提线木偶戏惊艳到了](https://www.douyin.com/search/%E8%A2%AB%E6%B3%89%E5%B7%9E%E6%8F%90%E7%BA%BF%E6%9C%A8%E5%81%B6%E6%88%8F%E6%83%8A%E8%89%B3%E5%88%B0%E4%BA%86) — 922.7万
+6. [金正恩抵达北京](https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC) — 1102.9万
+7. [让世界见识到中餐的厉害](https://www.douyin.com/search/%E8%AE%A9%E4%B8%96%E7%95%8C%E8%A7%81%E8%AF%86%E5%88%B0%E4%B8%AD%E9%A4%90%E7%9A%84%E5%8E%89%E5%AE%B3) — 1095.7万
+8. [被泉州提线木偶戏惊艳到了](https://www.douyin.com/search/%E8%A2%AB%E6%B3%89%E5%B7%9E%E6%8F%90%E7%BA%BF%E6%9C%A8%E5%81%B6%E6%88%8F%E6%83%8A%E8%89%B3%E5%88%B0%E4%BA%86) — 926.2万
 9. [天赐杯子默队战胜TCG](https://www.douyin.com/search/%E5%A4%A9%E8%B5%90%E6%9D%AF%E5%AD%90%E9%BB%98%E9%98%9F%E6%88%98%E8%83%9CTCG) — 922.3万
 10. [自制爆浆橘子脆皮捏捏](https://www.douyin.com/search/%E8%87%AA%E5%88%B6%E7%88%86%E6%B5%86%E6%A9%98%E5%AD%90%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F) — 922.1万
 
