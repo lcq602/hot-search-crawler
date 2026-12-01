@@ -10,7 +10,7 @@ set -euo pipefail
 
 repo="${REPO:-solarhell/hot-search-crawler}"
 workflow="${1:-live.yml}"
-ref="${REF:-main}"
+ref="${REF:-master}"
 
 : "${GITHUB_TOKEN:?请先设置 GITHUB_TOKEN（fine-grained PAT，需要 Actions: Read and write）}"
 
