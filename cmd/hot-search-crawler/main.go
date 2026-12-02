@@ -15,6 +15,7 @@ import (
 	"time"
 
 	"github.com/solarhell/hot-search-crawler/internal/crawl"
+	"github.com/solarhell/hot-search-crawler/internal/rss"
 	"github.com/solarhell/hot-search-crawler/internal/source"
 	"github.com/solarhell/hot-search-crawler/internal/store"
 )
@@ -164,6 +165,11 @@ func runOnce(
 			return 1
 		}
 		logger.Info("实时快照已写入", "path", latestPath)
+		if err := rss.WriteFeeds(cfg.dataDir, snapshot, "https://lcq602.github.io/hot-search-crawler"); err != nil {
+			logger.Error("生成 RSS 订阅失败", "error", err)
+			return 1
+		}
+		logger.Info("RSS 订阅已生成", "dir", cfg.dataDir)
 		return 0
 	}
 
