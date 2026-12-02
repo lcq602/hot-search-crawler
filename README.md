@@ -8,7 +8,15 @@
 [![crawl](https://github.com/solarhell/hot-search-crawler/actions/workflows/crawl.yml/badge.svg)](https://github.com/solarhell/hot-search-crawler/actions/workflows/crawl.yml)
 [![live](https://github.com/solarhell/hot-search-crawler/actions/workflows/live.yml/badge.svg)](https://github.com/solarhell/hot-search-crawler/actions/workflows/live.yml)
 
-**实时 JSON**：<https://solarhell.github.io/hot-search-crawler/latest.json>
+**实时 JSON**：<https://lcq602.github.io/hot-search-crawler/latest.json>
+
+**RSS 订阅**（在 Folo / Inoreader / Feedly 中添加）：
+- 微博热搜：<https://lcq602.github.io/hot-search-crawler/weibo.xml>
+- 抖音热搜：<https://lcq602.github.io/hot-search-crawler/douyin.xml>
+- 小红书热搜：<https://lcq602.github.io/hot-search-crawler/xiaohongshu.xml>
+- 全平台热搜：<https://lcq602.github.io/hot-search-crawler/rss.xml>
+
+RSS 与实时 JSON 使用同一轮抓取结果，由 GitHub Actions 每 10 分钟随 Pages 一起更新。
 
 <!-- BEGIN HOTSEARCH -->
 > 数据更新于 **2026-12-02 10:24**（Asia/Shanghai），展示今日榜单前 10。
