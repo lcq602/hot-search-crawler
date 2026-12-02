@@ -7,6 +7,12 @@ on:
     # 外部定时器未配置时的低频兜底；配置后仍保留，频率远低于 10 分钟。
     - cron: "13,43 * * * *"
   workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - "cmd/**"
+      - "internal/**"
+      - ".github/workflows/live.yml"
 
 permissions:
   contents: read
